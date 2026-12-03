@@ -19,8 +19,8 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "OpenTok",
-                url: "https://s3.us-east-1.amazonaws.com/artifact.tokbox.com/rel/otkit-ios-sdk-xcframework/OpenTok-iOS-2.36.0.zip",
-                checksum: "51f1b4dca9db75b5025d8740e315b09e6bb9d4cb88380713173d3a80a6f76423"),
+                url: "https://s3.us-east-1.amazonaws.com/artifact.tokbox.com/rel/otkit-ios-sdk-xcframework/OpenTok-iOS-2.35.2.zip",
+                checksum: "43cd753f81541693684d769825b285640ace1be92d63b5f2f564c5d6576933c6"),
         .target(name: "OpenTokClientSDKVideo",
                 path: "Sources",
                 resources: [
